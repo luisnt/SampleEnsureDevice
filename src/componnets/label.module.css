@@ -1,0 +1,38 @@
+.main {
+    user-select: none;
+    border-radius: 4px;
+    border: 1px solid rgb(0, 0, 129);
+    white-space: nowrap;
+    width: 870px;
+}
+
+.button {
+    color: white;
+    background-color: rgb(0, 0, 129);
+    border: 1px solid rgb(0, 0, 129);
+    border-left: 0px solid rgb(0, 0, 129);
+    padding: 2px 4px;
+    margin: 0px;
+    margin-right: 8px;
+    margin-left: 0px;
+    border-radius: 4px 0px 0px 4px;
+    display: inline-block;
+    white-space: nowrap;
+    user-select: none;
+    cursor: pointer;
+    transition: ease-in-out 2s cubic-bezier(0.95, 0.05, 0.795, 1);
+}
+
+.button:hover {
+    background-color: rgb(0, 70, 221);
+}
+
+.value {
+    padding: 2px 4px;
+    margin: 0px;
+    margin-right: 8px;
+    margin-left: 0px;
+    border-radius: 4px;
+    display: inline-block;
+    user-select: none;
+}

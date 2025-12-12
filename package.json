@@ -1,6 +1,9 @@
 {
   "name": "project",
   "version": "0.1.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -11,15 +14,23 @@
   "dependencies": {
     "next": "16.0.10",
     "react": "19.2.1",
-    "react-dom": "19.2.1"
+    "react-dom": "19.2.1",
+    "uuid": "^13.0.0"
   },
   "devDependencies": {
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/uuid": "^11.0.0",
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
     "eslint-config-next": "16.0.10",
     "typescript": "^5"
+  },
+  "packageManager": "pnpm@10.25.0",
+  "imports": {
+    "#/*": "./*",
+    "#server/*": "./server/*",
+    "#tests/*": "./tests/*"
   }
 }
